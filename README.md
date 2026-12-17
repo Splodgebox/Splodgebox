@@ -5,7 +5,7 @@
 <h1 align="center">👋 Hey there, I'm Splodgebox</h1>
 
 <p align="center">
-  Software Engineer at Alten (Client: Thales)
+  Software Engineer at Vanguard
 </p>
 
 <p align="center">
